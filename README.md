@@ -112,6 +112,7 @@ All 3 ultrasonic `TRIG` pins are tied together to `D2` (`GPIO2`) and polled sequ
 
 ## 👥 Team
 
-* **[Member 1 Name]** – Hardware & Embedded Firmware
-* **[Member 2 Name]** – Mechanical 3D Design & Assembly
-* **[Member 3 Name]** – Testing, Calibration & Documentation
+1.Divakar R
+2.Sidhesh MK
+3.Rupesh AC
+4.Siddharth D
