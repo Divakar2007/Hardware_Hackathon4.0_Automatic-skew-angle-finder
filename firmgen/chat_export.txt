@@ -1,0 +1,37 @@
+FirmGen Chat Export - Automatic Skew Angle Finder
+================================================
+
+Project: Automatic Skew Angle Finder
+Hardware Hackathon 4.0
+
+---
+FirmGen Generated Plan:
+1. Research ultrasonic sensor calibration for plate dimensions
+2. Design 2-axis motor control system with TB6612FNG driver
+3. Implement skew angle calculation algorithm
+4. Calibrate Z-axis thickness measurement
+5. Build hardware prototype and test
+6. Integrate FirmGen task tracking
+
+---
+FirmGen Iteration History:
+- Iteration 1: Initial sensor placement research
+- Iteration 2: Motor driver integration and testing
+- Iteration 3: Skew angle calculation refinement
+- Iteration 4: Thickness measurement calibration
+- Iteration 5: Hardware prototype v1 build
+- Iteration 6: Final testing and documentation
+
+---
+Key Decisions:
+- Used ESP32-C3 for WiFi connectivity and processing
+- Shared TRIG pin for all 3 ultrasonic sensors to save GPIO
+- OLED display for real-time operator interface
+- Keypad for start/emergency stop control
+
+---
+Next Steps:
+- FirmGen task plan integration
+- PCB design for final version
+- 3D CAD model refinement
+- Demo video production

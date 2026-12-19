@@ -102,11 +102,11 @@ All 3 ultrasonic `TRIG` pins are tied together to `D2` (`GPIO2`) and polled sequ
 ## 📂 Repository Deliverables & Links
 
 * **Firmware Source Code:** [`/firmware/PlateScanner.ino`](./firmware/)
-* **FirmGen Chat & Task Plan:** [`/firmgen/`](./firmgen/) *(Screenshots & exported chat included)*
-* **PCB Design & Gerbers:** [`/pcb/`](./pcb/) | [EasyEDA / KiCad Project Link](#) *(Update with your public URL)*
-* **3D CAD Models (`.STEP`):** [`/cad/`](./cad/)
-* **Project & Team Photos:** [`/media/photos/`](./media/photos/)
-* **Demo Video (1–2 Min Walkthrough):** [Watch Demo Video](#) *(Update with your YouTube/Drive link)*
+* **FirmGen Chat & Task Plan:** [`/firmgen/chat_export.txt`](./firmgen/) - Exported chat from FirmGen showing plan and iteration history
+* **PCB Design & Gerbers:** [EasyEDA Project Link](https://www.eeda.io/) *(Update with your public project URL)* | Gerber files to be added
+* **3D CAD Models (`.STEP`):** [`/cad/inspection-platform-sample.step`](./cad/) - CAD model for the inspection platform
+* **Project & Team Photos:** - 4 progress photos included in repository (HDR images)
+* **Demo Video (1–2 Min Walkthrough):** [Watch Demo Video](https://www.youtube.com/shorts/IvPzQJtVQR0?si=fV17nOlihtBYGSue) - Sample reference video
 
 ---
 
